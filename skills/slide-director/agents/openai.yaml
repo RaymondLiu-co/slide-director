@@ -1,4 +1,4 @@
 interface:
   display_name: "演示导演"
-  short_description: "根据材料反问你想打动观众的方式，选用合适的技能制作并检查演示文件"
-  default_prompt: "用 $slide-director 读完这份材料后，先问我想让观众看到什么效果，再选合适的技能制作演示文件。"
+  short_description: "根据材料推荐讲法，发现可用技能，选定后制作并检查演示文件"
+  default_prompt: "用 $slide-director 读完我的材料，先给我两三种讲法并推荐一个，等我选好再制作演示文件。"
