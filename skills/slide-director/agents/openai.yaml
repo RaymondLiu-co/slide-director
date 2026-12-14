@@ -1,4 +1,4 @@
 interface:
   display_name: "演示导演"
-  short_description: "根据材料推荐讲法，发现可用技能，选定后制作并检查演示文件"
-  default_prompt: "用 $slide-director 读完我的材料，先给我两三种讲法并推荐一个，等我选好再制作演示文件。"
+  short_description: "逐题确认要求，按需推荐演示工具，确认后检查安装，再展示真实模板供选择"
+  default_prompt: "用 $slide-director 保留原稿，每次问我一题，至少三轮后推荐最合适的工具，不限已安装的工具。等我确认再检查，缺少就安装，给我看两三个真实模板或样页，等我选好再制作。"
